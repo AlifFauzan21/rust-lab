@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ESP32 Rust LED Control</title>
+  <style>
+    body { font-family: sans-serif; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; background: #121212; color: #fff; }
+    button { padding: 20px 44px; font-size: 1.3rem; font-weight: bold; border: none; border-radius: 12px; background: #ff5722; color: white; cursor: pointer; transition: transform 0.1s; }
+    button:active { transform: scale(0.95); }
+  </style>
+</head>
+<body>
+  <form action="/toggle" method="post">
+    <button type="submit">Toggle LED GPIO2</button>
+  </form>
+</body>
+</html>
