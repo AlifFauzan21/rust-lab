@@ -1,0 +1,11 @@
+# Build artifacts Rust & ESP-IDF
+**/target/
+**/.embuild/
+**/*.rs.bk
+*.pdb
+
+# Environment & IDE
+.env
+.vscode/
+.idea/
+.DS_Store
